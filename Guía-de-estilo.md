@@ -1,0 +1,2 @@
+# Guía de estilo
+Cómo tal la guía de estilo que definimos es totalmente igual a la guía que hemos venido trabajando a lo largo de las clases, no estamos sujetos a una guí a de estilo de Google, o de Checkstyle, etc. Nos apegamos mucho a la forma de desarrollar los tutoriales y el respectivo taller, además de la información de las diapositivas.
