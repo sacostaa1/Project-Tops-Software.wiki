@@ -6,4 +6,8 @@ CarsDealer es una aplicación que le permitirá al usuario acceder a un concesio
 ## Samuel Acosta Aristizábal
 ## Juan Alberto Rodríguez Orozco
 
-# 
+[[Entregable]]
+
+[[Guía de estilo]]
+
+[[Reglas de programación]]
